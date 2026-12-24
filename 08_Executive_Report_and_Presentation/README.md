@@ -75,4 +75,4 @@ Both deliverables highlight the major findings from the analysis:
 
 The Executive Report and Presentation bring together the complete Black Friday Sales Analysis project, connecting the analytical process with evidence-based business insights and practical recommendations.
 
-Together, they communicate the project's central message: **protect what already drives revenue, develop the value of underperforming customer bases, and use validated behavioural evidence to target future Black Friday performance more precisely.**
+
